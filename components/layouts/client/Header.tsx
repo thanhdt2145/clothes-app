@@ -1,0 +1,71 @@
+import React from 'react'
+import Container from './Container'
+import Link from 'next/link'
+import { Input } from '@/components/ui/input'
+import { Heart, Search, ShoppingCart, User2 } from 'lucide-react'
+
+const Header = () => {
+
+  const nav = [
+    {
+      id: 1,
+      name: 'Bộ sưu tập',
+      href: '/',
+    },
+    {
+      id: 2,
+      name: 'Nam',
+      href: '/',
+    },
+    {
+      id: 3,
+      name: 'Nữ',
+      href: '/',
+    },
+    {
+      id: 4,
+      name: 'Dành cho trẻ em',
+      href: '/',
+    },
+    {
+      id: 5,
+      name: 'Khuyến mãi',
+      href: '/',
+    },
+  ]
+  return (
+  <div className="bg-surface">
+    <Container className="flex flex-wrap items-center justify-between gap-x-8 gap-y-3 py-2 lg:flex-nowrap">
+
+      <div className="order-1 shrink-0 text-3xl font-bold uppercase lg:text-4xl">
+        LUMI<span className="text-brand">.</span>
+      </div>
+
+      <div className="order-2 hidden flex-1 justify-around lg:flex">
+        {nav.map((item) => (
+          <Link key={item.id} href={item.href} className="text-sm">{item.name}</Link>
+        ))}
+      </div>
+
+      <div className="order-2 flex items-center gap-2 lg:order-4">
+        <div className="flex h-7 w-7 md:h-8.5 md:w-8.5 lg:h-10 lg:w-10 items-center justify-center rounded-full bg-page">
+          <Heart className="size-3 md:size-4 lg:size-5 text-black" />
+        </div>
+        <div className="flex h-7 w-7 md:h-8.5 md:w-8.5 lg:h-10 lg:w-10 items-center justify-center rounded-full bg-black">
+          <ShoppingCart className="size-3 md:size-4 lg:size-5 text-white" />
+        </div>
+        <div className="hidden h-10 w-10 items-center justify-center rounded-full bg-black lg:flex">
+          <User2 className="size-3 md:size-4 lg:size-5 text-white" />
+        </div>
+      </div>
+
+      <div className="relative order-3 basis-full lg:flex-1 lg:basis-0">
+        <Input className="rounded-2xl bg-surface py-4 pl-8 text-sm" type="text" placeholder="Nhập tên sản phẩm..." />
+        <Search className="absolute left-2 top-1/2 h-4 w-4 -translate-y-1/2 text-muted-ink" />
+      </div>
+    </Container>
+  </div>
+)
+}
+
+export default Header
