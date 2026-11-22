@@ -34,22 +34,22 @@ const Header = () => {
     },
   ]
   return (
-  <div className="bg-surface">
+  <div className="bg-surface py-2">
     <Container className="flex flex-wrap items-center justify-between gap-x-8 gap-y-3 py-2 lg:flex-nowrap">
 
-      <div className="order-1 shrink-0 text-3xl font-bold uppercase lg:text-4xl">
+      <div className="order-1 shrink-0 text-3xl font-bold uppercase lg:text-4xl text-ink">
         LUMI<span className="text-brand">.</span>
       </div>
 
       <div className="order-2 hidden flex-1 justify-around lg:flex">
         {nav.map((item) => (
-          <Link key={item.id} href={item.href} className="text-sm">{item.name}</Link>
+          <Link key={item.id} href={item.href} className="text-sm text-ink">{item.name}</Link>
         ))}
       </div>
 
       <div className="order-2 flex items-center gap-2 lg:order-4">
-        <div className="flex h-7 w-7 md:h-8.5 md:w-8.5 lg:h-10 lg:w-10 items-center justify-center rounded-full bg-page">
-          <Heart className="size-3 md:size-4 lg:size-5 text-black" />
+        <div className="flex h-7 w-7 md:h-8.5 md:w-8.5 lg:h-10 lg:w-10 items-center justify-center rounded-full bg-black">
+          <Heart className="size-3 md:size-4 lg:size-5 text-white" />
         </div>
         <div className="flex h-7 w-7 md:h-8.5 md:w-8.5 lg:h-10 lg:w-10 items-center justify-center rounded-full bg-black">
           <ShoppingCart className="size-3 md:size-4 lg:size-5 text-white" />
@@ -60,7 +60,7 @@ const Header = () => {
       </div>
 
       <div className="relative order-3 basis-full lg:flex-1 lg:basis-0">
-        <Input className="rounded-2xl bg-surface py-4 pl-8 text-sm" type="text" placeholder="Nhập tên sản phẩm..." />
+        <Input className="rounded-2xl bg-surface h-10 pl-8 text-sm border-2 border-gray-200" type="text" placeholder="Nhập tên sản phẩm..." />
         <Search className="absolute left-2 top-1/2 h-4 w-4 -translate-y-1/2 text-muted-ink" />
       </div>
     </Container>

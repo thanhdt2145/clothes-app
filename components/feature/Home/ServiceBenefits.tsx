@@ -6,7 +6,7 @@ const ServiceBenefits = () => {
     return (
         <div className="">
             <Container className="flex flex-col md:flex-row justify-between lg:gap-6 gap-4">
-                <div className="flex items-center w-full lg:w-1/3 gap-1 bg-surface rounded-xl p-2">
+                <div className="flex items-center w-full lg:w-1/3 gap-2 bg-surface rounded-xl px-2 py-4">
                     <div className="w-10 h-10 rounded-full bg-red-200 flex items-center justify-center">
                         <Truck className="w-5 h-5 text-brand" />
                     </div>
@@ -16,7 +16,7 @@ const ServiceBenefits = () => {
                     </div>
                 </div>
 
-                <div className="flex items-center w-full lg:w-1/3 gap-1 bg-surface rounded-xl p-2">
+                <div className="flex items-center w-full lg:w-1/3 gap-2 bg-surface rounded-xl px-2 py-4">
                     <div className="w-10 h-10 rounded-full bg-green-200 flex items-center justify-center">
                         <RotateCcw className="w-5 h-5 text-success" />
                     </div>
@@ -26,7 +26,7 @@ const ServiceBenefits = () => {
                     </div>
                 </div>
 
-                <div className="flex items-center w-full lg:w-1/3 gap-1 bg-surface rounded-xl p-2">
+                <div className="flex items-center w-full lg:w-1/3 gap-2 bg-surface rounded-xl px-2 py-4">
                     <div className="w-10 h-10 rounded-full bg-amber-200 flex items-center justify-center">
                         <ShieldCheck className="w-5 h-5 text-amber-600" />
                     </div>

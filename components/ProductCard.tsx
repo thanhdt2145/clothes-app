@@ -18,13 +18,13 @@ const ProductCard = ({ label, fav, addCart, rating }: ProductCardProps) => {
                         <ImageIcon className="w-6 h-6 lg:w-10 lg:h-10 text-muted-ink" />
                         {label}
                         <div className="absolute top-2 right-2">
-                            <button className="bg-gray-100 w-5 h-5 md:w-6.5 md:h-6.5 lg:w-8 lg:h-8 rounded-full flex justify-center items-center">
-                                <Heart className="size-2.5 md:size-3 lg:size-4" />
+                            <button className="bg-gray-100 w-8 h-8 md:w-10 md:h-10 rounded-full flex justify-center items-center">
+                                <Heart className="size-4 md:size-5" />
                             </button>
                         </div>
                         <div className="absolute bottom-2 right-2">
-                            <button className="w-7 h-7 md:w-8.5 md:h-8.5 lg:w-10 lg:h-10 bg-black flex items-center justify-center rounded-full">
-                                <Plus className="text-white size-2.5 md:size-3.5 lg:size-4.5" />
+                            <button className="w-10 h-10 md:w-14 md:h-14 bg-black flex items-center justify-center rounded-full">
+                                <Plus className="text-white size-4.5 md:size-5.5" />
                             </button>
                         </div>
                     </div>
