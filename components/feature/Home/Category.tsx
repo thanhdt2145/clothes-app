@@ -117,7 +117,7 @@ const Category = () => {
                             <div className="line-clamp-1 text-sm">{item.name}</div>
                         </div>
                     ))}
-                    <Link href={'//'} className="flex flex-col gap-1 transition-all hover:translate-x-1 p-2">
+                    <Link href={'/categories'} className="flex flex-col gap-1 transition-all hover:translate-x-1 p-2">
                         <div className="w-20 h-20 bg-gray-100 flex justify-center items-center rounded-lg"><ChevronRight className="size-8 text-gray-300" /></div>
                         <div className=" text-sm text-center">
                             Xem tất cả
