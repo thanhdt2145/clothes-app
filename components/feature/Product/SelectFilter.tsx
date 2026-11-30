@@ -23,10 +23,10 @@ const SelectFilter = () => {
                         Sắp xếp :
                     </div>
                     <Select items={items}>
-                        <SelectTrigger className="w-50">
+                        <SelectTrigger className="w-50 h-10!">
                             <SelectValue placeholder="Lựa chọn" />
                         </SelectTrigger>
-                        <SelectContent>
+                        <SelectContent className="h-10">
                             <SelectGroup>
                                 {items.map((item) => (
                                     <SelectItem key={item.value} value={item.value}>

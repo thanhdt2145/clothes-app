@@ -1,7 +1,7 @@
 
 import { create } from "zustand";
 
-type DialogType = "filter-category-mobile" | "confirm" | "success" | "error" | null;
+type DialogType = "filter-category-mobile" | "confirm" | "success" | "error" | "new-address"|null;
 
 interface DialogStore {
   isOpen: boolean;

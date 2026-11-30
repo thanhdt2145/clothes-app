@@ -3,6 +3,7 @@
 import { Dialog } from "@/components/ui/dialog";
 import { useDialogStore } from "@/stores/useDialogStore";
 import FilterDialog from "../feature/Product/FilterDialog";
+import NewAddress from "./NewAddress";
 
 export default function DialogGlobal() {
   const isOpen = useDialogStore((state) => state.isOpen);
@@ -20,6 +21,10 @@ export default function DialogGlobal() {
     >
       {type === "filter-category-mobile" && (
         <FilterDialog />
+      )}
+
+      {type === "new-address" && (
+        <NewAddress />
       )}
     </Dialog>
   );
