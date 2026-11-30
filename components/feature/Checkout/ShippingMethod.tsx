@@ -25,10 +25,10 @@ const ShippingMethod = () => {
                     <Package />
                     <div className="flex items-center justify-between w-full">
                         <div className="grid">
-                            <div className="font-medium text-base leading-5">Giao nhanh</div>
-                            <div className="text-sm">Nhận nhanh trong 2H</div>
+                            <div className="font-medium text-base leading-5">Tiêu chuẩn</div>
+                            <div className="text-sm">Nhận hàng từ 2-3 ngày</div>
                         </div>
-                        <div className="font-medium">30.000đ</div>
+                        <div className="font-medium text-green-700">Miễn phí</div>
                     </div>
                 </div>
             </div>
