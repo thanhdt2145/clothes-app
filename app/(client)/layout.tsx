@@ -1,6 +1,7 @@
 import GlobalDialog from "@/components/Dialog/DialogGlobal";
 import Footer from "@/components/layouts/client/Footer";
 import Header from "@/components/layouts/client/Header";
+import { Toaster } from "sonner";
 
 
 export default function ClientLayout({
@@ -15,6 +16,7 @@ export default function ClientLayout({
         {children}
       </main>
       <GlobalDialog />
+      <Toaster position="top-right" richColors />
       <Footer />
     </div>
   );

@@ -8,8 +8,13 @@ import SelectSize from '@/components/feature/Product/SelectSize'
 import Container from '@/components/layouts/client/Container'
 import ProductCard from '@/components/ProductCard'
 import { Separator } from '@/components/ui/separator'
+import { getProducts } from '@/services/Product'
+import { connection } from 'next/server'
 
-const Page = () => {
+const Page = async () => {
+  await connection();
+  const products = await getProducts();
+  console.log("product page", products)
   return (
     <Container>
       <div className="flex gap-6 lg:py-4">
@@ -17,7 +22,7 @@ const Page = () => {
         <aside className="mt-2 hidden h-screen w-75 shrink-0 lg:flex flex-col gap-4 border py-2 rounded-lg border-gray-200">
           <PrivewFilter />
           <Separator />
-          <CategoryFilter/>
+          <CategoryFilter />
           <Separator />
           <SelectSize />
           <Separator />
@@ -31,8 +36,8 @@ const Page = () => {
         <main className="min-w-0 flex flex-col gap-3 flex-1">
           <SelectFilter />
           <div className="grid grid-cols-2 gap-4 md:grid-cols-3 lg:grid-cols-3">
-            {[1, 2, 3, 4, 5, 6, 7, 8].map((item) => (
-              <ProductCard key={item} />
+            {products.map((item) => (
+              <ProductCard product={item} key={item.name} />
             ))}
           </div>
           <ProductPagination />
